@@ -19,7 +19,6 @@
 
 <a name="cc2"/>
 ## 二、CacheCloud提供哪些功能 ###
-### CacheCloud主要提供的功能如下：
 +  **监控统计：**	提供了机器、应用、实例下各个维度数据的监控和统计界面。
 +  **一键开启：**	Redis Standalone、Redis Sentinel、Redis Cluster三种类型的应用，无需手动配置初始化。
 +  **Failover：**	支持哨兵,集群的高可用模式。
