@@ -53,7 +53,7 @@ Redis的开发人员如同使用Mysql一样，不需要运维Mysql服务器，�
 ## 四、CacheCloud提供的价值 ###
 +  规模化自动运维：	降低运维成本，降低人为操作出错率。
 +  自由伸缩：	    提供灵活的伸缩性，应用扩容/收缩成本降低，机器资源得到重复利用。
-+  团队提升，开源贡献:提升云产品开发设计经验,自己作为开发者和使用者，Eating your own dog food。
++  团队提升，开源贡献： 提升云产品开发设计经验,自己作为开发者和使用者，Eating your own dog food。
 
 <a name="cc5"/>
 ## 五、CacheCloud在搜狐的规模 ###
@@ -102,11 +102,13 @@ Redis的开发人员如同使用Mysql一样，不需要运维Mysql服务器，�
         2. 上传war包到特定目录下:如/opt/cachecloud-web
         3: 拷贝cachecloud-web-1.0-SNAPSHOT.conf配置到/opt/cachecloud-web目录下,注意必须跟war包同目录才生效
         4. 作为linux服务启动:
-        sudo ln -s /opt/cachecloud-web/cachecloud-web-1.0-SNAPSHOT.war /etc/init.d/cachecloud-web 
+        sudo ln -s /opt/cachecloud-web/cachecloud-web-1.0-SNAPSHOT.war /etc/init.d/cachecloud-web
+ 
         /etc/init.d/cachecloud-web start
 #####(3). 登录确认
 
-#####(a) 访问：http://your_domain:9999/manage/login (9999是tomcat的端口号，具体要参考第三节中的online.properties和local.properties中的web.port)
+#####(a) 访问：
+http://your_domain:9999/manage/login (9999是tomcat的端口号，具体要参考第三节中的online.properties和local.properties中的web.port)
 	本地测试必须绑定host: 127.0.0.1 your_domain，因为cookie是绑定在your_domain域名上的。
 #####(b) 如果访问正常，请使用用户名:admin、密码:admin访问系统，跳转到应用列表下：
 <img src="http://i2.itc.cn/20160125/3084_365af079_a76e_4bc9_6107_2d2c13bb8dbb_1.jpg">
@@ -114,7 +116,7 @@ Redis的开发人员如同使用Mysql一样，不需要运维Mysql服务器，�
 <a name="cc7-4"/>
 ####4、添加机器
 #####(1). 运行脚本:
-cachecloud项目中的cachecloud-init.sh(目录：cachecloud-web\src\main\resources\script\cachecloud-init.sh)脚本是用来初始化服务器的cachecloud环境，主要工作如下：
+cachecloud项目中的cachecloud-init.sh脚本是用来初始化服务器的cachecloud环境，主要工作如下：
 
 +  **(a). 创建cachecloud项目用户**：因为cachecloud项目的部分功能(redis启动、服务器监控)是通过ssh完成的，所以这里的用户和密码要和项目中的相对应，具体详见第三节。
 
