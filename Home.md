@@ -108,8 +108,7 @@ Redis的开发人员如同使用Mysql一样，不需要运维Mysql服务器，�
 #####(3). 登录确认
 
 #####(a) 访问：
-http://your_domain:9999/manage/login (9999是tomcat的端口号，具体要参考第三节中的online.properties和local.properties中的web.port)
-	本地测试必须绑定host: 127.0.0.1 your_domain，因为cookie是绑定在your_domain域名上的。
+http://127.0.0.1:9999/manage/login (9999是tomcat的端口号，具体要参考第三节中的online.properties和local.properties中的web.port)。
 #####(b) 如果访问正常，请使用用户名:admin、密码:admin访问系统，跳转到应用列表下：
 <img src="http://i2.itc.cn/20160125/3084_365af079_a76e_4bc9_6107_2d2c13bb8dbb_1.jpg">
 
@@ -139,7 +138,9 @@ cachecloud项目中的cachecloud-init.sh脚本是用来初始化服务器的cach
 +  (e). 请确保/opt/有足够的硬盘空间，因为/opt/cachecloud/data要存储RDB和AOF的持久化文件，如果硬盘过小，会造成持久化失败。（如果硬盘确实很小，建议建立一个软链接到/opt/cachecloud/data,且保证软链接的目录也是username用户，一定要保证/opt/cachecloud的目录结构）
 +  (f). 脚本中目前使用的是redis-3.0.6，如有需要请自行替换，建议使用3.0 release以后的版本。
     
-
+#####(4). 添加机器 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;进入管理员界面(http://ip:port/manage/total/list)，进入机器管理，点击添加机器，添加机器信息是开通应用的基础。
+<img src="http://i2.itc.cn/20160127/3084_c9d9d17b_4e86_a17f_5442_cf9cc08c68f3_1.jpg"/>
 
 
 
