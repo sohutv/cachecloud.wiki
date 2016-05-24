@@ -86,12 +86,10 @@ Redis的开发人员如同使用Mysql一样，不需要运维Mysql服务器，�
 | :-------------------------- |:----------------------------- | :----------------------------------------:|
 | cachecloud.db.url      | mysql驱动url     | jdbc:mysql://127.0.0.1:3306/cache-cloud |
 | cachecloud.db.user     | mysql用户名      |  admin |
-| cachecloud.db.password | mysql密码        |  admin | 
-| cachecloud.machine.username | 服务器用户名,用于ssh        | ${your machine username} | 
-| cachecloud.machine.password | 服务器密码,用于ssh        |  ${your machine password} | 
+| cachecloud.db.password | mysql密码        |  admin |  
 | web.port | spring-boot内嵌tomcat启动端口        | 8080  | 		
 		
-		
+更加详细的配置，请参考[系统配置](http://cachecloud.github.io/2016/05/24/CacheCloud%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE%E8%AF%B4%E6%98%8E/)。 		
 		
 <a name="cc7-3"/>
 <a name="cc7-3"/>
