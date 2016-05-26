@@ -89,7 +89,8 @@ Redis的开发人员如同使用Mysql一样，不需要运维Mysql服务器，�
 | cachecloud.db.password | mysql密码        |  admin |  
 | web.port | spring-boot内嵌tomcat启动端口        | 8080  | 		
 		
-更加详细的配置，请参考[系统配置](http://cachecloud.github.io/2016/05/24/CacheCloud%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE%E8%AF%B4%E6%98%8E/)。 		
+更加详细的配置，请参考: [系统配置](http://cachecloud.github.io/2016/05/24/CacheCloud%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE%E8%AF%B4%E6%98%8E/) 		
+**请在系统第一次启动后，进入后台管理中对配置进行详细配置，有些配置是比较重要的，例如cachecloud管理机器用到了ssh，配置中涉及到了ssh用户名、密码、端口等等。** 		
 		
 <a name="cc7-3"/>
 <a name="cc7-3"/>
