@@ -1,4 +1,5 @@
 ### wiki文档目录
++ [快速接入](https://github.com/sohutv/cachecloud/wiki/3.%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%AB%AF%E6%8E%A5%E5%85%A5%E6%96%87%E6%A1%A3)
 + [用户功能](https://github.com/sohutv/cachecloud/wiki/1.%E7%94%A8%E6%88%B7%E5%8A%9F%E8%83%BD)
 + [运维功能](https://github.com/sohutv/cachecloud/wiki/2.%E8%BF%90%E7%BB%B4%E5%8A%9F%E8%83%BD)
 + [服务器端接入文档](https://github.com/sohutv/cachecloud/wiki/3.%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%AB%AF%E6%8E%A5%E5%85%A5%E6%96%87%E6%A1%A3)
