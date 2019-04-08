@@ -22,9 +22,16 @@
 ### 其他相关资源
 + Cachecloud视频教程在线：  [http://my.tv.sohu.com/pl/9100280/index.shtml](http://my.tv.sohu.com/pl/9100280/index.shtml)
 + CacheCloud视频教程百度网盘:  [http://pan.baidu.com/s/1c2mET5e](http://pan.baidu.com/s/1c2mET5e)
-+ Redis入门视频教程： [http://my.tv.sohu.com/pl/9102138/index.shtml](http://my.tv.sohu.com/pl/9102138/index.shtml)
-+ Redis入门PPT：  [http://pan.baidu.com/s/1jIztTcy](http://pan.baidu.com/s/1jIztTcy)
 + QQ群：  534429768
+
+Redis开发运维公众号：关注Redis开发运维实战，发布Cachecloud最新动态，帮大家减轻工作负担。
+
+![Redis开发运维公众号](https://camo.githubusercontent.com/1dfd263ce5fcd07e0107e1a9a65bd094df31315b/68747470733a2f2f75706c6f61642d696d616765732e6a69616e7368752e696f2f75706c6f61645f696d616765732f313439333837382d333365343330323038376535623330362e6a70673f696d6167654d6f6772322f6175746f2d6f7269656e742f7374726970253743696d61676556696577322f322f772f31323430)
+
+微信群：
+
+![微信二维码](https://camo.githubusercontent.com/92f3577e84b06d61f52b7f548dfddf60349b476b/687474703a2f2f69302e6974632e636e2f32303139303232312f6161635f38343333316366395f306361645f643063345f353436645f3164356530356161373661365f312e6a706567)
+
 
 
  
