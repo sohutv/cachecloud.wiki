@@ -1,37 +1,77 @@
-### wiki文档目录
-+ [快速接入](https://github.com/sohutv/cachecloud/wiki/3.%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%AB%AF%E6%8E%A5%E5%85%A5%E6%96%87%E6%A1%A3)
-+ [用户功能](https://github.com/sohutv/cachecloud/wiki/1.%E7%94%A8%E6%88%B7%E5%8A%9F%E8%83%BD)
-+ [运维功能](https://github.com/sohutv/cachecloud/wiki/2.%E8%BF%90%E7%BB%B4%E5%8A%9F%E8%83%BD)
-+ [服务器端接入文档](https://github.com/sohutv/cachecloud/wiki/3.%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%AB%AF%E6%8E%A5%E5%85%A5%E6%96%87%E6%A1%A3)
-+ [客户端接入文档](https://github.com/sohutv/cachecloud/wiki/4.%E5%AE%A2%E6%88%B7%E7%AB%AF%E7%AB%AF%E6%8E%A5%E5%85%A5%E6%96%87%E6%A1%A3)
-+ [设计文档](https://github.com/sohutv/cachecloud/wiki/5.%E8%AE%BE%E8%AE%A1%E6%96%87%E6%A1%A3)
-+ [常见概念和问题](https://github.com/sohutv/cachecloud/wiki/6.%E5%B8%B8%E8%A7%81%E6%A6%82%E5%BF%B5%E5%92%8C%E9%97%AE%E9%A2%98)
+## 一、快速接入
 
-### 官方博客文档目录
-+ [常见问题](http://cachecloud.github.io/2016/04/12/CacheCloud%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98/)
-+ [已存在Redis接入CacheCloud](http://cachecloud.github.io/2016/04/17/%E5%B7%B2%E5%AD%98%E5%9C%A8Redis%E6%8E%A5%E5%85%A5CacheCloud/)
-+ [资源归档](http://cachecloud.github.io/2016/04/12/CacheCloud%E6%96%87%E6%A1%A3%E5%BD%92%E6%A1%A3/)
-+ [开发计划](http://cachecloud.github.io/2016/04/17/v2%E8%AE%A1%E5%88%92/)
-+ [迁移工具](http://cachecloud.github.io/2016/06/28/1.2.%20%E8%BF%81%E7%A7%BB%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E/)
-+ [CacheCloud客户端上报说明](http://cachecloud.github.io/2016/05/31/cachecloud%E5%AE%A2%E6%88%B7%E7%AB%AF%E7%BB%9F%E8%AE%A1%E4%B8%8A%E6%8A%A5%E5%8A%9F%E8%83%BD/)
-+ [Cachecloud中Redis的相关配置](http://cachecloud.github.io/2016/06/09/Cachecloud%E4%B8%ADRedis%E7%9A%84%E7%9B%B8%E5%85%B3%E9%85%8D%E7%BD%AE/)
-+ [CacheCloud 1.2更新列表](http://cachecloud.github.io/2016/07/11/1.2.%20CacheCloud%201.2%E6%9B%B4%E6%96%B0%E5%88%97%E8%A1%A8/)
-+ [cachecloud高可用部署方案](http://cachecloud.github.io/2016/07/21/Cachecloud%E9%AB%98%E5%8F%AF%E7%94%A8%E9%83%A8%E7%BD%B2%E6%96%B9%E6%A1%88/)
+- 1.1 [快速接入](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/quickstart/index.md)
 
+## 二、系统介绍
 
-### 其他相关资源
-+ Cachecloud视频教程在线：  [http://my.tv.sohu.com/pl/9100280/index.shtml](http://my.tv.sohu.com/pl/9100280/index.shtml)
-+ CacheCloud视频教程百度网盘:  [http://pan.baidu.com/s/1c2mET5e](http://pan.baidu.com/s/1c2mET5e)
-+ QQ群：  534429768
+- 2.1 [Redis版本说明](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/intro/redisVersion.md)
+- 2.2 [CC客户端版本说明](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/intro/releaseNote.md)
 
-Redis开发运维公众号：关注Redis开发运维实战，发布Cachecloud最新动态，帮大家减轻工作负担。
+## 三、系统接入
 
-![Redis开发运维公众号](https://camo.githubusercontent.com/1dfd263ce5fcd07e0107e1a9a65bd094df31315b/68747470733a2f2f75706c6f61642d696d616765732e6a69616e7368752e696f2f75706c6f61645f696d616765732f313439333837382d333365343330323038376535623330362e6a70673f696d6167654d6f6772322f6175746f2d6f7269656e742f7374726970253743696d61676556696577322f322f772f31323430)
+- 3.1 [系统初始化](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/access/init.md)
+- 3.2 [系统配置说明](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/access/config.md)
+- 3.3 [系统资源管理](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/access/resource.md)
+- 3.4 [客户端接入](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/access/client.md)
+- 3.5 [部署文档](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/access/docker.md)
 
-微信群：
+## 四、系统功能
 
-![微信二维码](https://camo.githubusercontent.com/92f3577e84b06d61f52b7f548dfddf60349b476b/687474703a2f2f69302e6974632e636e2f32303139303232312f6161635f38343333316366395f306361645f643063345f353436645f3164356530356161373661365f312e6a706567)
+- 4.1客户端功能
+  - 4.1.1 [账户申请](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/client-register.md)
+  - 4.1.2 应用管理
+    - [统计信息](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/client-appStats.md)
+    - [应用详情](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/client-desc.md)
+    - [实例列表&应用拓扑](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/client-instances.md)
+    - [连接信息](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/client-conn.md)
+    - [命令曲线](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/client-cmd.md)
+    - [延迟监控](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/client-latency.md)
+    - [日报统计](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/client-daily.md)
+    - [命令执行](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/client-cmdexe.md)
+    - [键值分析](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/client-analysis.md)
+  - 4.1.3 [我的申请](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/job.md)
 
+- 4.2 运维端功能
+  - 数据统计
+    - [全局统计](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/statistics.md)
+    - [client统计](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/client-statistic.md)
+    - [server统计](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/server-statistic.md)
+  - 运维功能
+    - [工单审批](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/operation-job.md)
+    - [应用运维](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/operation-app.md)
+    - [实例运维](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/operation-instance.md)
+    - [应用导入](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/operation-import.md)
+    - [数据迁移](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/operation-migrate.md)
+    - [诊断工具](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/operation-diagnostic.md)
+    - [机器管理](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/operation-machine.md)
+  - 配置管理
+    - [报警配置](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/operation-alert.md)
+    - [系统配置](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/operation-systemalert.md)
+    - [资源管理](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/operation-resource.md)
+    - [模板管理](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/operation-module.md)
+    - [模板配置](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/operation-template.md)
+  - 任务管理
+    - [任务流](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/operation-task.md)
+    - [调度任务](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/operation-schedule.md)
+  - [用户管理](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/operation-user.md)
+  - [系统通知](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/function/system-alert.md)
 
+## 五、运维手册
+- [基础概念](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/operate/baseConcept.md)
+- [基础运维](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/operate/baseOperate.md)
+- [应用部署](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/operate/appDeploy.md)
+- [应用升级](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/operate/appUpgrade.md)
+- [应用报警](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/operate/appAlert.md)
+- [Redis机器授权](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/operate/ssh.md)
+- [系统运维优化](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/operate/baseOptimize.md)
 
- 
+## 六、FAQ常见问题
+- [关于CacheCloud平台](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/troubleshooting/cachecloud.md)
+- 关于Redis使用
+  - [常用Jedis异常类](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/troubleshooting/exception.md)
+  - [JedisPool优化](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/troubleshooting/jedispoolconfig.md)
+  - [bigkey的寻找与优化](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/troubleshooting/bigkey.md)
+  - [hotkey的寻找与优化](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/troubleshooting/hotkey.md)
+  - [Redis内存优化](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/troubleshooting/memory.md)
+  - [Liunx系统优化](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/troubleshooting/liunx.md)
+  - [activeDefrag引起redis周期性延迟](/sohutv/cachecloud/blob/main/cachecloud-web/src/main/resources/static/wiki/troubleshooting/activefrag.md)
